@@ -1,0 +1,36 @@
+/* La ya tout les règle du site */
+body {
+  font-family: Arial, sans-serif;  /* Police du site */
+  margin: 0;                       /* Enlève la marge par défaut */
+  background-color: #f4f4f4;       /* Couleur de fond */
+  color: #222222;                  /* Couleur du texte */
+  line-height: 1.6;                /* Espace entre les lignes */
+
+/* -- Menu de navigation-- */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;                   /* met le menu au-dessus de tout le reste de la page quand on défile pour éviter le bug*/
+  background-color: #a9f387;       /* Couleur du menu */
+}
+
+/* ---- Contenu principal -- */
+main {
+  max-width: 900px;                /* largeur maximale du truc qui va être dedans */
+  margin: 20px auto;               /* sa "auto" = centré horizontalement */
+  padding: 0 20px;
+}
+
+h1 {
+  color: #000000;
+}
+
+h2 {
+  color: #c8102e;                  /* Titres h2 en rouge */
+}
+
+h5 {
+   color: #000000;
+
+
+}
